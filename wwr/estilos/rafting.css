@@ -2,7 +2,7 @@
   --cor-primaria: #faf7f2;
   --cor-secundaria: #f2ece4;
   --cor-destaque1: #140f0d;
-  --cor-destaque2: #6e5d54;
+  --cor-destaque2: #52443d;
   --fonte-titulo: 'Times New Roman', Georgia, serif;
   --fonte-body: Arial, Helvetica, sans-serif;
 }
@@ -582,7 +582,7 @@ footer nav.redes-sociais {
   margin: 16px 0;
 }
 
-.cta-banner h2 {
+.cta-banner h1 {
   color: var(--cor-primaria);
   font-size: 1.35rem;
   font-weight: normal;
